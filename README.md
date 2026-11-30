@@ -18,7 +18,7 @@ A local-first video editing workspace where an AI agent works directly inside yo
 - Local agent runtime with an extensible plugin architecture
 - Human-controlled, agent-assisted editing
 
-`Rust` `egui` `Python` `TypeScript` `Docker` `AWS` `Prometheus` `Grafana`
+`Rust` `egui` `Python` `TypeScript` `Docker` `AWS` `Prometheus` `SQLite`
 
 </td>
 <td width="50%" valign="top">
