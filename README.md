@@ -10,7 +10,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### [Splic](https://splic.co)
+### [Splic](https://splic-co.vercel.app/)
 
 A local-first video editing workspace where an AI agent works directly inside your editing environment.
 
